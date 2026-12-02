@@ -1,0 +1,107 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#e9e9ff">
+  <meta name="description" content="The final demo of Memories of an Old Home, a physical tilt maze for SM5360 Making Interactive Things.">
+  <title>Memories of an Old Home | Final Demo</title>
+  <style>
+    @font-face {
+      font-family: Pixelify Sans;
+      src: url("../final/assets/PixelifySans-Bold.ttf") format("truetype");
+      font-weight: 700;
+      font-display: swap;
+    }
+
+    :root {
+      color-scheme: light;
+      --ink: #242e5c;
+      --blue: #4656aa;
+      --line: #6977c8;
+      --panel: #f9f8ff;
+      --pixel: "Pixelify Sans", ui-monospace, monospace;
+      font-family: "Segoe UI", system-ui, sans-serif;
+      color: var(--ink);
+      background: #e9e9ff;
+    }
+
+    * { box-sizing: border-box; }
+    body { margin: 0; }
+
+    main {
+      width: min(calc(100% - 2rem), 65rem);
+      margin-inline: auto;
+      padding-block: clamp(1.5rem, 5vh, 3.5rem);
+    }
+
+    header { margin-bottom: 1.2rem; }
+    h1 {
+      margin: 0 0 .45rem;
+      color: var(--ink);
+      font: 700 clamp(2.15rem, 6vw, 3.5rem) / 1 var(--pixel);
+      text-wrap: balance;
+    }
+
+    header p, footer p { margin: 0; line-height: 1.55; }
+
+    .viewer {
+      border: 2px solid var(--line);
+      background: var(--panel);
+      box-shadow: 5px 5px 0 #b5b9e6;
+    }
+
+    .viewer-label {
+      margin: 0;
+      padding: .5rem .75rem;
+      background: var(--blue);
+      color: #fff;
+      font: 700 1rem / 1.2 var(--pixel);
+    }
+
+    video {
+      display: block;
+      width: 100%;
+      height: auto;
+      aspect-ratio: 16 / 9;
+      background: #171d39;
+      object-fit: contain;
+    }
+
+    footer {
+      display: flex;
+      align-items: flex-start;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: .5rem 1.25rem;
+      padding: .75rem;
+      font-size: .9375rem;
+    }
+
+    a { color: #374790; text-underline-offset: .19em; }
+    a:focus-visible {
+      outline: 2px solid var(--line);
+      outline-offset: 3px;
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <header>
+      <h1>Memories of an Old Home</h1>
+      <p>Tilt a television-shaped controller to guide a ball through a miniature home.</p>
+    </header>
+
+    <section class="viewer" aria-labelledby="demo-title">
+      <h2 class="viewer-label" id="demo-title">Final Demo</h2>
+      <video controls playsinline preload="metadata" poster="poster.jpg" width="1920" height="1080" aria-labelledby="demo-title">
+        <source src="demo.mp4" type="video/mp4">
+      </video>
+      <footer>
+        <p>Pengran Chen, Mengyang Tang and Jingjun Jiang<br>SM5360 Making Interactive Things</p>
+        <a href="demo.mp4">Open MP4</a>
+      </footer>
+    </section>
+  </main>
+</body>
+</html>
